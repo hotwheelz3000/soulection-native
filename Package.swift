@@ -30,7 +30,7 @@ let rustTargets: [Target] = hasRust ? [
 ] : []
 
 let package = Package(
-    name: "MyApp",
+    name: "SoulectionNative",
     defaultLocalization: "en",
     platforms: [
         .iOS(.v17),
@@ -40,8 +40,8 @@ let package = Package(
         // An xtool project should contain exactly one library product,
         // representing the main app.
         .library(
-            name: "MyApp",
-            targets: ["MyApp"]
+            name: "SoulectionNative",
+            targets: ["SoulectionNative"]
         ),
     ],
     dependencies: [
@@ -51,7 +51,7 @@ let package = Package(
     ],
     targets: rustTargets + [
         .target(
-            name: "MyApp",
+            name: "SoulectionNative",
             dependencies: hasRust ? ["AppCore"] : [],
             exclude: ["swiftgen.yml"],
             resources: [
